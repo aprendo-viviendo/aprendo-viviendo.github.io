@@ -325,6 +325,13 @@ h1 em {
   font-size: 12px;
 }
 
+.form-message {
+  display: none;
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
 footer {
   padding: 20px 24px;
   background: var(--logo-v);

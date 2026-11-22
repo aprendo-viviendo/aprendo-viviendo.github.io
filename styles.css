@@ -32,6 +32,11 @@ a {
   text-decoration: inherit;
 }
 
+.gtm-noscript-iframe {
+  display: none;
+  visibility: hidden;
+}
+
 /* Global Site Footer */
 .site-footer {
   background: #fefefe;
@@ -97,4 +102,66 @@ a {
     gap: 16px;
     font-size: 0.95rem;
   }
+}
+
+.home-page {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 20px;
+  place-items: center;
+  background: #fbfaf7;
+  color: #30382a;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+.home-page .home-main {
+  max-width: 640px;
+}
+
+.home-page .hero-logo {
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 24px;
+  object-fit: cover;
+}
+
+.home-page .brand {
+  margin: 0 0 18px;
+  color: #668541;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.home-page h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.home-page .welcome {
+  margin: 20px 0 30px;
+  color: #62685b;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.home-page .cta {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 4px;
+  background: #668541;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-page .cta:hover, .home-page .cta:focus-visible {
+  background: #bb8f60;
 }
